@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="details-container">
+    <img th:src="${product.imageUrl}" width="350">
+    <div>
+        <h2 th:text="${product.name}"></h2>
+        <h3>₹ <span th:text="${product.price}"></span></h3>
+        <p th:text="${product.description}"></p>
+
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+</div>
+
+</body>
+</html>
